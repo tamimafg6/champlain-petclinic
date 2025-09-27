@@ -355,7 +355,7 @@ export default function ProductList(): JSX.Element {
               &#9776; Filters
             </button>
           )}
-          <div className="grid">
+          <div className="recently-viewed-flex">
             {isLoading ? (
               <p>Loading items...</p>
             ) : productList.length > 0 ? (
@@ -379,4 +379,6 @@ export default function ProductList(): JSX.Element {
       </div>
     </div>
   );
+
+  /**recently-viewed-list used to be grid changed it since I wanted it to be horizontally scrollable */
 }
